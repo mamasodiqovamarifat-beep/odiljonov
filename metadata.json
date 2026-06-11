@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Legends",
+  "description": "Professional 3D Racing Game simulation with WebGL and intermediate Unity C# architecture guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
